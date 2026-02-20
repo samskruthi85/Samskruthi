@@ -1,0 +1,59 @@
+{
+  "graph_id": "757dad10-a209-4e6f-a454-c88aef385796",
+  "user_graph": {
+    "entities": [
+      {
+        "id": "e_mvr2873f9",
+        "name": "Entity 1",
+        "type": "entity",
+        "attributes": []
+      },
+      {
+        "id": "e_wt0h9k4w4",
+        "name": "Entity 2",
+        "type": "entity",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Entity 1",
+        "target": "Entity 2",
+        "type": "relationship",
+        "label": "1:N"
+      }
+    ]
+  },
+  "diff": {
+    "entities": {
+      "added": [
+        {
+          "id": "e_mvr2873f9",
+          "name": "Entity 1",
+          "type": "entity",
+          "attributes": []
+        },
+        {
+          "id": "e_wt0h9k4w4",
+          "name": "Entity 2",
+          "type": "entity",
+          "attributes": []
+        }
+      ],
+      "removed": []
+    },
+    "relationships": {
+      "added": [
+        {
+          "source": "Entity 1",
+          "target": "Entity 2",
+          "type": "relationship",
+          "label": "1:N"
+        }
+      ],
+      "removed": [],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}

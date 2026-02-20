@@ -1,0 +1,147 @@
+{
+  "graph_id": "cf8fc10a-d6f3-4836-ab2b-01df18126eca",
+  "user_graph": {
+    "entities": [
+      {
+        "id": "e_pmov5x1w9",
+        "name": "Entity 1",
+        "type": "entity",
+        "attributes": []
+      },
+      {
+        "id": "e_2ubz35ikl",
+        "name": "Entity 2",
+        "type": "entity",
+        "attributes": []
+      }
+    ],
+    "relationships": []
+  },
+  "diff": {
+    "entities": {
+      "added": [
+        {
+          "id": "e_pmov5x1w9",
+          "name": "Entity 1",
+          "type": "entity",
+          "attributes": []
+        },
+        {
+          "id": "e_2ubz35ikl",
+          "name": "Entity 2",
+          "type": "entity",
+          "attributes": []
+        }
+      ],
+      "removed": [
+        {
+          "id": "ent_customer",
+          "name": "Customer"
+        },
+        {
+          "id": "ent_address",
+          "name": "Address"
+        },
+        {
+          "id": "ent_category",
+          "name": "Category"
+        },
+        {
+          "id": "ent_product",
+          "name": "Product"
+        },
+        {
+          "id": "ent_price_history",
+          "name": "PriceHistory"
+        },
+        {
+          "id": "ent_warehouse",
+          "name": "Warehouse"
+        },
+        {
+          "id": "ent_inventory",
+          "name": "InventoryStock"
+        },
+        {
+          "id": "ent_order",
+          "name": "Order"
+        },
+        {
+          "id": "ent_order_item",
+          "name": "OrderItem"
+        },
+        {
+          "id": "ent_payment",
+          "name": "Payment"
+        }
+      ]
+    },
+    "relationships": {
+      "added": [],
+      "removed": [
+        {
+          "from_entity": "ent_customer",
+          "to_entity": "ent_address",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_customer",
+          "to_entity": "ent_order",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_category",
+          "to_entity": "ent_category",
+          "name": "Recursive",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_category",
+          "to_entity": "ent_product",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_product",
+          "to_entity": "ent_price_history",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_product",
+          "to_entity": "ent_inventory",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_product",
+          "to_entity": "ent_order_item",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_warehouse",
+          "to_entity": "ent_inventory",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_order",
+          "to_entity": "ent_order_item",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_order",
+          "to_entity": "ent_payment",
+          "name": "Standard",
+          "type": "ONE_TO_ONE"
+        }
+      ],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}

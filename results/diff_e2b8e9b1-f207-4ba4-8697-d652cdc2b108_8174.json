@@ -1,0 +1,145 @@
+{
+  "graph_id": "e2b8e9b1-f207-4ba4-8697-d652cdc2b108",
+  "user_graph": {
+    "entities": [],
+    "relationships": []
+  },
+  "diff": {
+    "entities": {
+      "added": [],
+      "removed": [
+        {
+          "id": "ent_location",
+          "name": "Location"
+        },
+        {
+          "id": "ent_hive",
+          "name": "Hive"
+        },
+        {
+          "id": "ent_team",
+          "name": "Team"
+        },
+        {
+          "id": "ent_person",
+          "name": "Person"
+        },
+        {
+          "id": "ent_team_membership",
+          "name": "TeamMembership"
+        },
+        {
+          "id": "ent_inspection",
+          "name": "Inspection"
+        },
+        {
+          "id": "ent_harvest",
+          "name": "Harvest"
+        },
+        {
+          "id": "ent_product",
+          "name": "Product"
+        },
+        {
+          "id": "ent_sales",
+          "name": "Sales"
+        },
+        {
+          "id": "ent_sales_product",
+          "name": "SalesProduct"
+        },
+        {
+          "id": "ent_workshop",
+          "name": "Workshop"
+        },
+        {
+          "id": "ent_workshop_attendance",
+          "name": "WorkshopAttendance"
+        },
+        {
+          "id": "ent_hive_inspection",
+          "name": "HiveInspection"
+        }
+      ]
+    },
+    "relationships": {
+      "added": [],
+      "removed": [
+        {
+          "from_entity": "ent_hive",
+          "to_entity": "ent_location",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_team_membership",
+          "to_entity": "ent_team",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_team_membership",
+          "to_entity": "ent_person",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_inspection",
+          "to_entity": "ent_team",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_harvest",
+          "to_entity": "ent_hive",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_harvest",
+          "to_entity": "ent_team",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_sales_product",
+          "to_entity": "ent_sales",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_sales_product",
+          "to_entity": "ent_product",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_workshop_attendance",
+          "to_entity": "ent_workshop",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_workshop_attendance",
+          "to_entity": "ent_person",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_hive_inspection",
+          "to_entity": "ent_hive",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        },
+        {
+          "from_entity": "ent_hive_inspection",
+          "to_entity": "ent_inspection",
+          "name": "Crow's Foot",
+          "type": "MANY_TO_ONE"
+        }
+      ],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}

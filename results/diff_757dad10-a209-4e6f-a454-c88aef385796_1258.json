@@ -1,0 +1,141 @@
+{
+  "graph_id": "757dad10-a209-4e6f-a454-c88aef385796",
+  "user_graph": {
+    "entities": [
+      {
+        "id": "e_y062ah081",
+        "name": "Entity 1",
+        "type": "entity",
+        "attributes": []
+      },
+      {
+        "id": "e_u76unu6sa",
+        "name": "Entity 2",
+        "type": "entity",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Entity 1",
+        "target": "Entity 2",
+        "type": "relationship",
+        "label": "related_to"
+      }
+    ]
+  },
+  "diff": {
+    "entities": {
+      "added": [
+        {
+          "id": "e_y062ah081",
+          "name": "Entity 1",
+          "type": "entity",
+          "attributes": []
+        },
+        {
+          "id": "e_u76unu6sa",
+          "name": "Entity 2",
+          "type": "entity",
+          "attributes": []
+        }
+      ],
+      "removed": [
+        {
+          "id": "ent_airport",
+          "name": "Airport"
+        },
+        {
+          "id": "ent_flight",
+          "name": "Flight"
+        },
+        {
+          "id": "ent_schedule",
+          "name": "FlightSchedule"
+        },
+        {
+          "id": "ent_passenger",
+          "name": "Passenger"
+        },
+        {
+          "id": "ent_ticket",
+          "name": "Ticket"
+        },
+        {
+          "id": "ent_ticket_segment",
+          "name": "TicketSegment"
+        },
+        {
+          "id": "ent_seat",
+          "name": "SeatAssignment"
+        },
+        {
+          "id": "ent_payment",
+          "name": "Payment"
+        }
+      ]
+    },
+    "relationships": {
+      "added": [
+        {
+          "source": "Entity 1",
+          "target": "Entity 2",
+          "type": "relationship",
+          "label": "related_to"
+        }
+      ],
+      "removed": [
+        {
+          "from_entity": "ent_airport",
+          "to_entity": "ent_flight",
+          "name": "Originates",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_airport",
+          "to_entity": "ent_flight",
+          "name": "Terminates",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_flight",
+          "to_entity": "ent_schedule",
+          "name": "Has instances",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_schedule",
+          "to_entity": "ent_ticket_segment",
+          "name": "Is booked on",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_passenger",
+          "to_entity": "ent_ticket",
+          "name": "Purchases",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_ticket",
+          "to_entity": "ent_ticket_segment",
+          "name": "Consists of",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_ticket",
+          "to_entity": "ent_payment",
+          "name": "Generates",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_ticket_segment",
+          "to_entity": "ent_seat",
+          "name": "Has assigned",
+          "type": "ONE_TO_ONE"
+        }
+      ],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}

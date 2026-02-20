@@ -1,0 +1,143 @@
+{
+  "graph_id": "c39c195c-cf95-41fe-ba42-9d0e247e43c2",
+  "user_graph": {
+    "entities": [],
+    "relationships": []
+  },
+  "diff": {
+    "entities": {
+      "added": [],
+      "removed": [
+        {
+          "id": "ent_customer",
+          "name": "Customer"
+        },
+        {
+          "id": "ent_car_group",
+          "name": "Car Group"
+        },
+        {
+          "id": "ent_car",
+          "name": "Car"
+        },
+        {
+          "id": "ent_rental_location",
+          "name": "Rental Location"
+        },
+        {
+          "id": "ent_reservation",
+          "name": "Reservation"
+        },
+        {
+          "id": "ent_rental_agreement",
+          "name": "Rental Agreement"
+        },
+        {
+          "id": "ent_invoice",
+          "name": "Invoice"
+        },
+        {
+          "id": "ent_insurance_package",
+          "name": "Insurance Package"
+        },
+        {
+          "id": "ent_rental_agreement_insurance",
+          "name": "RentalAgreementInsurance"
+        },
+        {
+          "id": "ent_car_transfer",
+          "name": "Car Transfer"
+        },
+        {
+          "id": "ent_damage_incident",
+          "name": "Damage Incident"
+        }
+      ]
+    },
+    "relationships": {
+      "added": [],
+      "removed": [
+        {
+          "from_entity": "ent_customer",
+          "to_entity": "ent_reservation",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_car_group",
+          "to_entity": "ent_car",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_car_group",
+          "to_entity": "ent_reservation",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_car",
+          "to_entity": "ent_rental_agreement",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_car",
+          "to_entity": "ent_car_transfer",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_rental_location",
+          "to_entity": "ent_car",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_rental_location",
+          "to_entity": "ent_reservation",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_rental_location",
+          "to_entity": "ent_car_transfer",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_reservation",
+          "to_entity": "ent_rental_agreement",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_ONE"
+        },
+        {
+          "from_entity": "ent_rental_agreement",
+          "to_entity": "ent_invoice",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_ONE"
+        },
+        {
+          "from_entity": "ent_rental_agreement",
+          "to_entity": "ent_damage_incident",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_rental_agreement",
+          "to_entity": "ent_rental_agreement_insurance",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_insurance_package",
+          "to_entity": "ent_rental_agreement_insurance",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        }
+      ],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}

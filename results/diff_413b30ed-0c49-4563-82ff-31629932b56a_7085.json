@@ -1,0 +1,133 @@
+{
+  "graph_id": "413b30ed-0c49-4563-82ff-31629932b56a",
+  "user_graph": {
+    "entities": [],
+    "relationships": []
+  },
+  "diff": {
+    "entities": {
+      "added": [],
+      "removed": [
+        {
+          "id": "ent_patient",
+          "name": "Patient"
+        },
+        {
+          "id": "ent_insurance",
+          "name": "Insurance Provider"
+        },
+        {
+          "id": "ent_contract",
+          "name": "Care Contract"
+        },
+        {
+          "id": "ent_service",
+          "name": "Medical Service"
+        },
+        {
+          "id": "ent_contract_service",
+          "name": "Contract Service Line"
+        },
+        {
+          "id": "ent_caregiver",
+          "name": "Caregiver"
+        },
+        {
+          "id": "ent_assignment",
+          "name": "Contract Assignment"
+        },
+        {
+          "id": "ent_visit",
+          "name": "Actual Service Visit"
+        },
+        {
+          "id": "ent_invoice",
+          "name": "Invoice"
+        },
+        {
+          "id": "ent_invoice_line",
+          "name": "Invoice Line Item"
+        }
+      ]
+    },
+    "relationships": {
+      "added": [],
+      "removed": [
+        {
+          "from_entity": "ent_patient",
+          "to_entity": "ent_contract",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_patient",
+          "to_entity": "ent_invoice",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_insurance",
+          "to_entity": "ent_contract",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_insurance",
+          "to_entity": "ent_invoice",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_contract",
+          "to_entity": "ent_contract_service",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_contract",
+          "to_entity": "ent_assignment",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_service",
+          "to_entity": "ent_contract_service",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_contract_service",
+          "to_entity": "ent_visit",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_caregiver",
+          "to_entity": "ent_assignment",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_caregiver",
+          "to_entity": "ent_visit",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_visit",
+          "to_entity": "ent_invoice_line",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        },
+        {
+          "from_entity": "ent_invoice",
+          "to_entity": "ent_invoice_line",
+          "name": "Crow's Foot",
+          "type": "ONE_TO_MANY"
+        }
+      ],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}

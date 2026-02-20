@@ -1,0 +1,45 @@
+{
+  "graph_id": "7236ccc8-847c-4844-a243-2cc875582da3",
+  "user_graph": {
+    "entities": [
+      {
+        "id": "e_h20knbp1d",
+        "name": "Entity 1",
+        "type": "entity",
+        "attributes": []
+      },
+      {
+        "id": "e_ou3tw4u8y",
+        "name": "Entity 2",
+        "type": "entity",
+        "attributes": []
+      }
+    ],
+    "relationships": []
+  },
+  "diff": {
+    "entities": {
+      "added": [
+        {
+          "id": "e_h20knbp1d",
+          "name": "Entity 1",
+          "type": "entity",
+          "attributes": []
+        },
+        {
+          "id": "e_ou3tw4u8y",
+          "name": "Entity 2",
+          "type": "entity",
+          "attributes": []
+        }
+      ],
+      "removed": []
+    },
+    "relationships": {
+      "added": [],
+      "removed": [],
+      "modified": [],
+      "reconnected": []
+    }
+  }
+}
